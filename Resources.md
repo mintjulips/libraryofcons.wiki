@@ -2,6 +2,7 @@
 <!DOCTYPE html>
 <html>
 
+
 <br><head><b>Resources</b></head>
 <br>
 <br>US Regulatory Landscape
@@ -50,9 +51,11 @@
 <br><a href="https://thehackernews.com/">https://thehackernews.com/</a>
 <br><a href="https://thecyberwire.com/">https://thecyberwire.com/</a>
 <br>
-<br>Other resources
-<br><a href="https://whatcms.org/">https://whatcms.org/</a>
+<br>Funding/Finance resources
+<br><a href="https://www.investopedia.com/>https://www.investopedia.com</a>
 <br><a href="https://www.crunchbase.com/">https://www.crunchbase.com/</a>
+<br>
+
 <br><br><br>
 
 </div>
