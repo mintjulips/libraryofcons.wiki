@@ -55,3 +55,55 @@ In the next section you'll learn how to use JavaScript and DOM methods.
 
 OK OK, LET’S SEE, LET’S SEE. WELL, I PASSED THE FIRST QUIZ. LET’S KEEP GOING.
 
+You've Completed Chapter 2
+You should now understand the fundamentals of how UI is rendered on the browser.
+
+HECK YEAH I DO.
+
+Chapter 3
+Updating UI with Javascript
+
+WOOHOO
+
+Open your code editor and create a new index.html file. Inside the HTML file, add the following code:
+
+WAIT WHAT’S MY CODE EDITOR?? ATOM IS NO LONGER A THING. WHAT DO I DO?
+
+_A code editor is a specialized text editor designed for writing and editing source code in programming languages. It typically includes features like syntax highlighting, auto-completion, and error detection to make coding easier and more efficient. (AI-assisted definition sourced from Wikipedia and Mozilla Founation)_
+
+I MEAN, I CAN KEEP USING THE “TEXT EDITS” DOCUMENT. I CURRENTLY HAVE 3 TEXT EDITS DOCUMENTS OPEN THAT I HAVEN’T SAVED YET BECAUSE I DON’T KNOW IF THE CODE/TEXT IN THEM IS WORTH SOMETHING OR NOT. SO, OK, USE TEXTEDIT, GOT IT.
+
+[follows steps]
+
+OK, SO I DO NEED A NEW “CODE EDITOR.” LOOKING UP CODE EDITORS FOR NEXT NOW. THIS WILL BE A SLIGHT TANGENT. THAT’S OK. IT’S ALL ABOUT TROUBLESHOOTING.
+
+https://medium.com/@Krishna_Rati/building-a-real-time-editor-in-next-js-with-mdxeditor-a-step-by-step-guide-32d3df9ec722
+
+THIS IS A NICE EXPLAINER. THE USER HAS ONLY 3 FOLLOWERS WHICH TELLS ME THAT THEY KNOW WHAT THEY ARE TALKING ABOUT AND THIS IS A PASSION. THE LESS FOLLOWERS THE BETTER. 
+
+https://mdxeditor.dev/
+
+TRYING IT LIVE. THIS LOOKS GREAT. OPEN-SOURCED. GITHUB-CONNECTED. PERFECT.
+
+To use MDXEditor in your project, install the @mdxeditor/editor NPM package in your React project:
+
+JESUS FUCKING CHRIST WHAT. IT’S LIKE WHICH CAME FIRST, THE CHICKEN OR THE EGG? GOING BACK TO GOOGLE.
+
+https://www.soubhagyajit.com/blogs/Top-6-Rich-Text-Editors-for-Next.js:-A-Comprehensive-Review
+
+[Best Text Editors:](https://www.soubhagyajit.com/blogs/Top-6-Rich-Text-Editors-for-Next.js:-A-Comprehensive-Review/#best-text-editors)
+
+[1. Jodit Rich Text Editor](https://www.soubhagyajit.com/blogs/Top-6-Rich-Text-Editors-for-Next.js:-A-Comprehensive-Review/#1-jodit-rich-text-editor)
+
+[Jodit Editor](https://www.npmjs.com/package/jodit-react)
+is a versatile and lightweight WYSIWYG (What You See Is What You Get) editor designed to simplify the process of content creation on the web. It provides users with an intuitive interface akin to a word processor, allowing them to generate rich text content without needing to write HTML or CSS code manually. Unlike other editor you don't have to install any custom plugin for additional features. Just write the custom configuration settings and you are good to go. It supports embedding, making tables , source code editing and a lot more.
+
+PERFECT. LET’S GO.
+
+Installation: npm install jodit-react --save
+
+IN WHAT??? OK GOING TO THE DISCORD:
+
+Hi there! Super basic question alert…. I'm learning Next.js for the first time. What "code editor" do you use?  I used to use Atom, but it's no longer available.
+
+A USER IS ALREADY TYPING. YAY!
