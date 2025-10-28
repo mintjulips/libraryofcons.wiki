@@ -107,3 +107,17 @@ IN WHAT??? OK GOING TO THE DISCORD:
 Hi there! Super basic question alert…. I'm learning Next.js for the first time. What "code editor" do you use?  I used to use Atom, but it's no longer available.
 
 A USER IS ALREADY TYPING. YAY!
+
+Hi [REDACTED].. I'm kapa.ai, your friendly support bot. I will try to answer your question by searching through the knowledge base. :wave:
+----------------------
+Great question! The most commonly recommended code editor for working with Next.js is Visual Studio Code (VS Code). Several official Next.js templates and guides specifically mention VS Code as a preferred editor, and it offers excellent support for JavaScript, TypeScript, and React out of the box. Additionally, there are useful extensions for formatting, MDX, and TypeScript that enhance the Next.js development experience [AgentGPT - AI Agents with Langchain & OpenAI](https://vercel.com/templates/next.js/agent-gpt) [Stablo Blog Installation](https://vercel.com/templates/next.js/stablo-blog).
+
+If you’re just getting started, you can download VS Code here: [<https://code.visualstudio.com/download](https://code.visualstudio.com/download>).
+
+Happy coding!
+----------------------
+Note: you can ask me a follow up question by @ mentioning me again
+
+AH, WELL, IT WAS THE AI BOT. GOOD RESPONSE SO FAR. I’M GLAD I DON’T HAVE TO BUG THE SERIOUS WEB DEVELOPERS WITH A NOOB QUESTION. 
+
+Downloading:  [<https://code.visualstudio.com/download](https://code.visualstudio.com/download>)
