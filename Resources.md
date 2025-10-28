@@ -55,6 +55,12 @@
 <br><a href="https://www.investopedia.com/>https://www.investopedia.com</a>
 <br><a href="https://www.crunchbase.com/">https://www.crunchbase.com/</a>
 <br>
+Technical/Web Dev Resources
+https://automattic.com/
+https://wordpress.org/support/forums/
+https://opensource.com/article/21/2/open-source-text-editors
+whatcms.org
+cloudfare
 
 <br><br><br>
 
