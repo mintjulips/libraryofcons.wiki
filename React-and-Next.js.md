@@ -121,3 +121,11 @@ Note: you can ask me a follow up question by @ mentioning me again
 AH, WELL, IT WAS THE AI BOT. GOOD RESPONSE SO FAR. I’M GLAD I DON’T HAVE TO BUG THE SERIOUS WEB DEVELOPERS WITH A NOOB QUESTION. 
 
 Downloading:  [<https://code.visualstudio.com/download](https://code.visualstudio.com/download>)
+
+OK, WE ARE IN. IT LOOKS LIKE ATOM, WHICH IS GOOD.
+
+“Use AI features with Copilot for free.” with a button to set up Copilot
+
+NAH.
+
+[goes through set-up steps]
